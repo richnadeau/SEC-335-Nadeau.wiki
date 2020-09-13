@@ -11,3 +11,5 @@ TCP Connect Scan: nmap 0.0.0.0 -sS
 The TCP Fin scan does the same thing as the TCP connect scan accept the TCP packets are all set with FIN flags causing responses from the server to be RST flagged.
 
 TCP FIN Scan: nmap 0.0.0.0 -sF
+
+Useful Tip: To scan IP's that are seen as down use -Pn to have nmap scan them (#nmap 0.0.0.0 -Pn)
