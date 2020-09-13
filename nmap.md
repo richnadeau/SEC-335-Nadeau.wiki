@@ -19,3 +19,5 @@ OS Scan for nmap: #nmap 0.0.0.0 -O
 How to use -iL: make a document with a list of IPs that you would like to scan in it. After that you can right nmap commands like this: #nmap -iL [document location] -sS -Pn -T3
 
 This will run nmap scan on all IPs listed in that document with all other switches included in the command.
+
+Different Intensity of Scans: -T0 slowest scan undetectable, -T1 little faster barely detectable, -T2 normal speed and normal detectable, -T3 Parallel Scan little speedier scan, -T4 Fast Scan easier to be detectable, -T5 insanely fast but insanely loud and detectable
