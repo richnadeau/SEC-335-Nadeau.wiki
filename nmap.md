@@ -21,3 +21,7 @@ How to use -iL: make a document with a list of IPs that you would like to scan i
 This will run nmap scan on all IPs listed in that document with all other switches included in the command.
 
 Different Intensity of Scans: -T0 slowest scan undetectable, -T1 little faster barely detectable, -T2 normal speed and normal detectable, -T3 Parallel Scan little speedier scan, -T4 Fast Scan easier to be detectable, -T5 insanely fast but insanely loud and detectable
+
+-p to select specific ports to scan for (This example will scan only port 80 on ip): #nmap 0.0.0.0 -p80
+
+-sV performs service detection on IPs given: nmap 0.0.0.0 -sV
