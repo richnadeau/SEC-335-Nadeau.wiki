@@ -16,10 +16,16 @@ Listing All Workspaces: #workspace
 
 Doing an NMAP in workspace using metasploit
 
-#db_nmap 192.168.80.131
+#db_nmap [ip address]
 
 Displaying hosts: #hosts
 
 Displaying services on hosts: #services
 
 Searching for module: #search [name]
+
+Select module: #use [name or number of latest search]
+
+Show options for module: #options
+
+Change options for module: #set [option name] [value]
