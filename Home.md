@@ -18,8 +18,22 @@ _Welcome to the SEC-335-Nadeau wiki!_
 
 [nmap](https://github.com/richnadeau/SEC-335-Nadeau/wiki/Lab-2-2-nmap)
 
+**Lab 3-1 Wiki**
+
+[nmap scripts](https://github.com/richnadeau/SEC-335-Nadeau/wiki/Lab-3-1-NSE)
+
 **Lab 3-2 and 3-3 Wikis**
+
+[nessus](https://github.com/richnadeau/SEC-335-Nadeau/wiki/Lab-3-2-and-3-3-Nessus)
 
 **Lab 4-1 Wikis**
 
-**Lab 5-1 and 5-2 Wikis**
+[cewl/rsmangler/medusa/hydra](https://github.com/richnadeau/SEC-335-Nadeau/wiki/Lab-4-1-cewl-rsmangler-medusa-hydra)
+
+**Lab 5-1 Wiki**
+
+[metasploit](https://github.com/richnadeau/SEC-335-Nadeau/wiki/Lab-5-1-Metasploit)
+
+**Lab 5-2 Wiki**
+
+[metasploit](https://github.com/richnadeau/SEC-335-Nadeau/wiki/Lab-5-2-Metasploit-Continued)
