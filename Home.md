@@ -37,3 +37,15 @@ _Welcome to the SEC-335-Nadeau wiki!_
 **Lab 5-2 Wiki**
 
 [metasploit](https://github.com/richnadeau/SEC-335-Nadeau/wiki/Lab-5-2-Metasploit-Continued)
+
+**Lab 6-1 Wiki**
+
+[Shell Shock](https://github.com/richnadeau/SEC-335-Nadeau/wiki/Lab-6-1-Shellshock)
+
+**Lab 8-1 Wiki**
+
+[John the Ripper](https://github.com/richnadeau/SEC-335-Nadeau/wiki/Lab-8-1-JTR)
+
+**Lab 9-1 Wiki**
+
+[PHP Web Shell](https://github.com/richnadeau/SEC-335-Nadeau/wiki/Lab-9-1-PHP-Web-Shell)
